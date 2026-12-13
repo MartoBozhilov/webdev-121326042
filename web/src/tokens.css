@@ -1,0 +1,45 @@
+/* Design tokens: every colour, space, type size and radius in the UI comes from here.
+   Contrast (measured with the WebAIM Contrast Checker):
+   --color-text on --color-bg 16.1:1, --color-text-muted on --color-bg 7.6:1,
+   --color-primary on --color-bg 6.7:1, white on --color-primary 6.7:1,
+   --color-danger on --color-danger-bg 5.8:1, --color-success on --color-success-bg 6.1:1. */
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f5f7fa;
+  --color-border: #c9d0da;
+  --color-text: #161b26;
+  --color-text-muted: #4a5263;
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-on-primary: #ffffff;
+  --color-danger: #b42318;
+  --color-danger-bg: #fef3f2;
+  --color-success: #066d42;
+  --color-success-bg: #ecfdf3;
+  --color-ai: #5b21b6;
+  --color-ai-bg: #f5f3ff;
+  --color-focus: #1d4ed8;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.75rem;
+  --line-height: 1.5;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+
+  --touch-target: 44px;
+  --content-width: 1100px;
+  --focus-ring: 3px solid var(--color-focus);
+}

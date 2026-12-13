@@ -1,0 +1,28 @@
+{
+  "name": "lab-booking",
+  "version": "1.0.0",
+  "description": "Система за резервация на университетски лаборатории — university lab booking",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node scripts/migrate.js && node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/services/**\" --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-branches=100 && node --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-coverage-exclude=\"test/**\" --test-coverage-lines=80",
+    "mcp": "node mcp-server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-pg-simple": "^10.0.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

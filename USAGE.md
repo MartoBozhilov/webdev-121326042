@@ -4,3 +4,6 @@ One row per agent session. In Gemini CLI, type `/stats` before you quit and copy
 
 | Date | Tool | Input tokens | Output tokens | Credits (if no tokens) | List-price cost |
 |---|---|---|---|---|---|
+| 2026-12-12 | Claude (claude.ai, Opus) | not shown | not shown | | not recorded: claude.ai shows no token counts per session |
+
+Prices: Gemini CLI rows use Google's Gemini API pricing page; the Claude row could not be priced because the chat does not show token counts.
